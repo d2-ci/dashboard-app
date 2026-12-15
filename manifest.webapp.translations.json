@@ -1,33 +1,23 @@
 [
   {
     "locale": "ar",
-    "shortcuts": {},
-    "title": "لوحة المعلومات",
-    "description": ""
+    "shortcuts": {}
   },
   {
     "locale": "ar_IQ",
-    "shortcuts": {},
-    "title": "لوحة المعلومات",
-    "description": ""
+    "shortcuts": {}
   },
   {
     "locale": "ckb",
-    "shortcuts": {},
-    "title": "شيتةل كردني داتا",
-    "description": ""
+    "shortcuts": {}
   },
   {
     "locale": "cs",
-    "shortcuts": {},
-    "title": "Ovládací panel",
-    "description": ""
+    "shortcuts": {}
   },
   {
     "locale": "da",
-    "shortcuts": {},
-    "title": "Dashboard",
-    "description": ""
+    "shortcuts": {}
   },
   {
     "locale": "en",
@@ -37,9 +27,7 @@
   },
   {
     "locale": "es",
-    "shortcuts": {},
-    "title": "Tablero",
-    "description": ""
+    "shortcuts": {}
   },
   {
     "locale": "es_419",
@@ -47,9 +35,7 @@
   },
   {
     "locale": "fr",
-    "shortcuts": {},
-    "title": "Tableau de bord",
-    "description": ""
+    "shortcuts": {}
   },
   {
     "locale": "hi_IN",
@@ -57,63 +43,43 @@
   },
   {
     "locale": "id",
-    "shortcuts": {},
-    "title": "Dasbor",
-    "description": ""
+    "shortcuts": {}
   },
   {
     "locale": "km",
-    "shortcuts": {},
-    "title": "ផ្ទាំងប៉ាណ្ណូបរិធាន",
-    "description": "កម្មវិធីផ្ទាំងប៉ាណ្ណូបរិធាន"
+    "shortcuts": {}
   },
   {
     "locale": "lo",
-    "shortcuts": {},
-    "title": "ກະດານຂ່າວ",
-    "description": ""
+    "shortcuts": {}
   },
   {
     "locale": "my",
-    "shortcuts": {},
-    "title": "အချက်အလက်များလေ့လာဆန်းစစ်ခြင်း",
-    "description": ""
+    "shortcuts": {}
   },
   {
     "locale": "nb",
-    "shortcuts": {},
-    "title": "Dashbord",
-    "description": ""
+    "shortcuts": {}
   },
   {
     "locale": "nl",
-    "shortcuts": {},
-    "title": "Dashboard",
-    "description": ""
+    "shortcuts": {}
   },
   {
     "locale": "prs",
-    "shortcuts": {},
-    "title": "داشبورد",
-    "description": ""
+    "shortcuts": {}
   },
   {
     "locale": "ps",
-    "shortcuts": {},
-    "title": "ډېشبورډ [ ډېسبورډ ]",
-    "description": ""
+    "shortcuts": {}
   },
   {
     "locale": "pt",
-    "shortcuts": {},
-    "title": "Painel de Instrumentos",
-    "description": ""
+    "shortcuts": {}
   },
   {
     "locale": "pt_BR",
-    "shortcuts": {},
-    "title": "Gráficos",
-    "description": ""
+    "shortcuts": {}
   },
   {
     "locale": "ro",
@@ -121,9 +87,7 @@
   },
   {
     "locale": "ru",
-    "shortcuts": {},
-    "title": "Инфопанель",
-    "description": ""
+    "shortcuts": {}
   },
   {
     "locale": "si",
@@ -131,33 +95,23 @@
   },
   {
     "locale": "sv",
-    "shortcuts": {},
-    "title": "instrumentbräda",
-    "description": ""
+    "shortcuts": {}
   },
   {
     "locale": "tet",
-    "shortcuts": {},
-    "title": "Painel Kontrolu",
-    "description": ""
+    "shortcuts": {}
   },
   {
     "locale": "tg",
-    "shortcuts": {},
-    "title": "Лавҳаи маълумот",
-    "description": ""
+    "shortcuts": {}
   },
   {
     "locale": "uk",
-    "shortcuts": {},
-    "title": "Інформаційна панель (дашборд)",
-    "description": ""
+    "shortcuts": {}
   },
   {
     "locale": "ur",
-    "shortcuts": {},
-    "title": "ڈیشبورڈ",
-    "description": ""
+    "shortcuts": {}
   },
   {
     "locale": "uz_Cyrl",
@@ -169,32 +123,22 @@
   },
   {
     "locale": "uz_UZ_Cyrl",
-    "shortcuts": {},
-    "title": "Бошқарув панели",
-    "description": ""
+    "shortcuts": {}
   },
   {
     "locale": "uz_UZ_Latn",
-    "shortcuts": {},
-    "title": "Boshqaruv paneli",
-    "description": ""
+    "shortcuts": {}
   },
   {
     "locale": "vi",
-    "shortcuts": {},
-    "title": "Bảng thông tin",
-    "description": ""
+    "shortcuts": {}
   },
   {
     "locale": "zh",
-    "shortcuts": {},
-    "title": "仪表盘",
-    "description": "DHIS2 驾驶舱小程序"
+    "shortcuts": {}
   },
   {
     "locale": "zh_CN",
-    "shortcuts": {},
-    "title": "状态面板",
-    "description": ""
+    "shortcuts": {}
   }
 ]
